@@ -1,7 +1,15 @@
 {
   "likesCount": 2,
-  "viewsCount": 22,
+  "viewsCount": 23,
   "events": [
+    {
+      "id": "N2dVaafbHutq",
+      "time": 1795472644,
+      "kind": "view",
+      "device": "Computador / Desktop",
+      "lang": "pt-BR",
+      "envelope": null
+    },
     {
       "id": "dVntWNpujy65",
       "time": 1795006021,
