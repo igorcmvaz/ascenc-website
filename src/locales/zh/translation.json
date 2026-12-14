@@ -346,7 +346,7 @@
     "successor": "NETUNO 官方继任软件",
     "title": "Triton：建筑雨水收集模拟与优化计算",
     "hero_desc": "只需几次点击，即可完成储水箱容积计算、经济可行性评估（NPV、IRR、回收期）、碳足迹核算 (LCA) 与多准则优选。",
-    "authors_short": "UFSC • Igor Catão Martins Vaz & Enedir Ghisi 教授",
+    "authors_short": "UFSC • Igor Catão Martins Vaz 教授 & Enedir Ghisi 教授",
     "btn_request_access": "下载",
     "btn_netuno_history": "查看 Netuno 4",
     "btn_like": "点赞 Triton",
@@ -429,7 +429,7 @@
     "back_to_triton": "返回 Triton 介绍页",
     "email_card_pill": "邮件 • 安装程序与手册",
     "email_card_title": "通过邮件获取安装程序 (.exe) 与技术手册 (.pdf)",
-    "email_card_desc": "您的申请已记录在我们的系统中。请点击下方按钮直接通过邮件 (igorcmvaz@gmail.com) 确认申请，以接收所选版本的安装程序与手册下载链接。",
+    "email_card_desc": "您的申请已记录在我们的系统中。请点击下方按钮直接通过邮件 (igor.catao@posgrad.ufsc.br) 确认申请，以接收所选版本的安装程序与手册下载链接。",
     "send_email_btn": "通过邮件发送下载申请",
     "copy_request_btn": "复制邮箱与申请内容",
     "copied_request": "邮箱与申请内容已复制！",
@@ -510,6 +510,7 @@
   "roles": {
     "Professora": "教授",
     "Professor": "教授",
+    "Professor / Pesquisador Principal": "教授 • 首席研究员",
     "Pesquisadora": "研究员",
     "Pesquisador": "研究员",
     "Pesquisador Doutorando": "博士研究生",
@@ -900,7 +901,7 @@
     "badge": "科研合作与技术支持",
     "title": "Triton 联络与建议反馈",
     "subtitle": "欢迎向我们提交您所在城市的水价费率表、反馈模拟测试中的异常，或共同开展学术研究与区域版本合作开发。",
-    "copy_email_btn": "复制 igorcmvaz@gmail.com",
+    "copy_email_btn": "复制 igor.catao@posgrad.ufsc.br",
     "email_copied": "邮箱已复制！",
     "open_issue_btn": "在 GitHub 提交 Issue",
     "form_title": "建议反馈与联络表单",
@@ -933,7 +934,7 @@
     "tariff_item5": "官方调价文件链接或 PDF 文件",
     "db_update_note": "课题组将在下一版本中将经核实的数据纳入官方 SQLite 数据库！",
     "team_title": "研发人员与团队领导",
-    "dev_role": "核心开发者 • 土木工程博士",
+    "dev_role": "首席研究员与教授 • 土木工程博士",
     "prof_role": "可持续环境研究组负责人 • 教授",
     "department": "土木工程系 • Trindade 校区"
   }

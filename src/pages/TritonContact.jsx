@@ -30,7 +30,7 @@ export default function TritonContact() {
     message: "",
   });
 
-  const authorEmail = "igorcmvaz@gmail.com";
+  const authorEmail = "igor.catao@posgrad.ufsc.br";
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -43,7 +43,7 @@ export default function TritonContact() {
       `[Triton Beta] ${formData.type}: ${formData.location || "Geral"} - ${formData.name || "Colaborador"}`
     );
     const body = encodeURIComponent(
-      `Olá, Igor e Prof. Enedir!\n\nEstou enviando uma mensagem/sugestão referente ao Triton (v0.1.0 Beta):\n\n• Nome: ${formData.name}\n• E-mail: ${formData.email}\n• Instituição / Empresa: ${formData.institution}\n• Localidade (Cidade/UF/País): ${formData.location}\n• Tipo de Contribuição: ${formData.type}\n\nDetalhes da Mensagem / Dados da Tarifa:\n${formData.message}\n\nAtenciosamente,\n${formData.name}`
+      `Olá, Prof. Igor e Prof. Enedir!\n\nEstou enviando uma mensagem/sugestão referente ao Triton (v0.1.0 Beta):\n\n• Nome: ${formData.name}\n• E-mail: ${formData.email}\n• Instituição / Empresa: ${formData.institution}\n• Localidade (Cidade/UF/País): ${formData.location}\n• Tipo de Contribuição: ${formData.type}\n\nDetalhes da Mensagem / Dados da Tarifa:\n${formData.message}\n\nAtenciosamente,\n${formData.name}`
     );
     window.location.href = `mailto:${authorEmail}?subject=${subject}&body=${body}`;
   };
@@ -98,7 +98,7 @@ ${formData.message}`;
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs sm:text-sm shadow-xs transition-all cursor-pointer"
               >
                 {copiedEmail ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
-                <span>{copiedEmail ? t("triton_contact.email_copied", "E-mail copiado!") : t("triton_contact.copy_email_btn", "Copiar igorcmvaz@gmail.com")}</span>
+                <span>{copiedEmail ? t("triton_contact.email_copied", "E-mail copiado!") : t("triton_contact.copy_email_btn", "Copiar igor.catao@posgrad.ufsc.br")}</span>
               </button>
               <a
                 href="https://github.com/igorcmvaz/triton/issues"
@@ -275,10 +275,10 @@ ${formData.message}`;
 
               <div className="space-y-2 text-xs text-slate-600 dark:text-zinc-300">
                 <div>
-                  <p className="font-bold text-slate-900 dark:text-white">Igor Catão Martins Vaz</p>
-                  <p className="text-slate-500 dark:text-zinc-400">{t("triton_contact.dev_role", "Desenvolvedor Principal • Doutor em Engenharia Civil")}</p>
-                  <a href="mailto:igorcmvaz@gmail.com" className="text-blue-600 dark:text-blue-400 hover:underline">
-                    igorcmvaz@gmail.com
+                  <p className="font-bold text-slate-900 dark:text-white">Prof. Igor Catão Martins Vaz</p>
+                  <p className="text-slate-500 dark:text-zinc-400">{t("triton_contact.dev_role", "Pesquisador Principal & Professor • Doutor em Engenharia Civil")}</p>
+                  <a href="mailto:igor.catao@posgrad.ufsc.br" className="text-blue-600 dark:text-blue-400 hover:underline">
+                    igor.catao@posgrad.ufsc.br
                   </a>
                 </div>
 

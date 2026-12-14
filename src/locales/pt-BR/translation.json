@@ -346,7 +346,7 @@
     "successor": "Sucessor Oficial do Netuno",
     "title": "Triton: Simulação e Dimensionamento de Água da Chuva",
     "hero_desc": "Dimensione reservatórios, avalie a viabilidade econômica (VPL, TIR, Payback), pegada de carbono (ACV) e decisão multicritério em poucos cliques.",
-    "authors_short": "UFSC • Igor Catão Martins Vaz & Prof. Enedir Ghisi",
+    "authors_short": "UFSC • Prof. Igor Catão Martins Vaz & Prof. Enedir Ghisi",
     "btn_request_access": "Download",
     "btn_netuno_history": "Ver Netuno 4",
     "btn_like": "Curtir o Triton",
@@ -429,7 +429,7 @@
     "back_to_triton": "Voltar à página do Triton",
     "email_card_pill": "E-mail • Instaladores & Manuais",
     "email_card_title": "Receber Instalador (.exe) e Manual (.pdf) por E-mail",
-    "email_card_desc": "Sua solicitação já foi registrada em nosso sistema. Clique no botão abaixo para enviar o pedido diretamente por e-mail (igorcmvaz@gmail.com) e receber o link com o instalador e o manual da edição solicitada.",
+    "email_card_desc": "Sua solicitação já foi registrada em nosso sistema. Clique no botão abaixo para enviar o pedido diretamente por e-mail (igor.catao@posgrad.ufsc.br) e receber o link com o instalador e o manual da edição solicitada.",
     "send_email_btn": "Enviar Pedido por E-mail",
     "copy_request_btn": "Copiar E-mail e Texto do Pedido",
     "copied_request": "E-mail e pedido copiados!",
@@ -510,6 +510,7 @@
   "roles": {
     "Professora": "Professora",
     "Professor": "Professor",
+    "Professor / Pesquisador Principal": "Professor • Pesquisador Principal",
     "Pesquisadora": "Pesquisadora",
     "Pesquisador": "Pesquisador",
     "Pesquisador Doutorando": "Doutorando",
@@ -899,7 +900,7 @@
     "badge": "Colaboração & Suporte Técnico",
     "title": "Contato e Sugestões para o Triton",
     "subtitle": "Ajude a aprimorar o Triton Beta enviando a planilha tarifária do seu município, reportando inconsistências em simulações ou propondo parcerias de pesquisa e novas edições regionais.",
-    "copy_email_btn": "Copiar igorcmvaz@gmail.com",
+    "copy_email_btn": "Copiar igor.catao@posgrad.ufsc.br",
     "email_copied": "E-mail copiado!",
     "open_issue_btn": "Abrir Issue no GitHub",
     "form_title": "Formulário de Contribuição e Contato",
@@ -932,7 +933,7 @@
     "tariff_item5": "Link ou PDF do decreto tarifário oficial",
     "db_update_note": "Nossa equipe atualizará o banco de dados SQLite oficial para a próxima versão!",
     "team_title": "Desenvolvedores & Coordenação",
-    "dev_role": "Desenvolvedor Principal • Doutor em Engenharia Civil",
+    "dev_role": "Pesquisador Principal & Professor • Doutor em Engenharia Civil",
     "prof_role": "Coordenador do Grupo de Pesquisa Espaço Sustentável",
     "department": "Departamento de Engenharia Civil • Campus Trindade"
   }

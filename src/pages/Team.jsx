@@ -30,6 +30,15 @@ export default function Team() {
         "orcid": "https://orcid.org/0000-0002-4782-2496",
         "lattes": "http://lattes.cnpq.br/3913788588121411",
         "researchgate": "https://www.researchgate.net/profile/Liseane-Thives"
+    },
+    {
+        "name": "Igor Catão Martins Vaz",
+        "role": "Professor / Pesquisador Principal",
+        "image": "./assets/team/igorcmvaz.png",
+        "orcid": "https://orcid.org/0000-0003-2433-223X",
+        "lattes": "http://lattes.cnpq.br/3846201039408286",
+        "researchgate": "https://www.researchgate.net/profile/Igor-Vaz-3",
+        "email": "igor.catao@posgrad.ufsc.br"
     }
 ];
 
@@ -49,14 +58,6 @@ export default function Team() {
         "orcid": "https://orcid.org/0000-0002-9374-1865",
         "lattes": "https://lattes.cnpq.br/3476347525352024",
         "researchgate": "https://www.researchgate.net/profile/Rafael-Flores-21?ev=prf_overview"
-    },
-    {
-        "name": "Igor Catão Martins Vaz",
-        "role": "Doutor",
-        "image": "./assets/team/igorcmvaz.png",
-        "orcid": "https://orcid.org/0000-0003-2433-223X",
-        "lattes": "http://lattes.cnpq.br/3846201039408286",
-        "researchgate": "https://www.researchgate.net/profile/Igor-Vaz-3"
     },
     {
         "name": "Hedelvan Emerson Fardin",
@@ -872,6 +873,8 @@ export default function Team() {
                     orcid={member.orcid}
                     researchgate={member.researchgate}
                     lattes={member.lattes}
+                    email={member.email}
+                    showEmailText={true}
                   />
                 ))}
               </div>

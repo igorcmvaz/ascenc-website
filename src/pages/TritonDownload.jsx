@@ -16,7 +16,7 @@ import {
   FileText
 } from "lucide-react";
 
-const AUTHOR_EMAIL = "igorcmvaz@gmail.com";
+const AUTHOR_EMAIL = "igor.catao@posgrad.ufsc.br";
 const GITHUB_URL = "https://github.com/igorcmvaz/triton";
 
 export default function TritonDownload() {
@@ -42,7 +42,7 @@ export default function TritonDownload() {
   const userPurpose = savedUser?.purpose || "Pesquisa Acadêmica";
 
   const requestEmailSubject = `Pedido de Download do Triton (${selectedEdition}) - ${userName || "Solicitante"}`;
-  const requestEmailBody = `Olá, Igor!
+  const requestEmailBody = `Olá, Prof. Igor!
 
 Gostaria de solicitar o link de download do instalador (.exe) e manual (.pdf) do Triton v0.2.0 Beta.
 
@@ -180,7 +180,7 @@ Obrigado(a)!`;
                 <p className="text-xs text-slate-700 dark:text-zinc-300 leading-relaxed">
                   {t(
                     "triton.email_card_desc",
-                    "Sua solicitação já foi registrada em nosso sistema. Clique no botão abaixo para confirmar o pedido diretamente no seu e-mail (igorcmvaz@gmail.com) e receber o link com o instalador e o manual da edição solicitada."
+                    "Sua solicitação já foi registrada em nosso sistema. Clique no botão abaixo para confirmar o pedido diretamente no seu e-mail (igor.catao@posgrad.ufsc.br) e receber o link com o instalador e o manual da edição solicitada."
                   )}
                 </p>
               </div>

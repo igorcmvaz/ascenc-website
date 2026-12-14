@@ -352,7 +352,7 @@
     "successor": "OFFICIAL SUCCESSOR TO NETUNO",
     "title": "Triton: Rainwater Harvesting Simulation & Sizing",
     "hero_desc": "Size tanks and evaluate economic feasibility (NPV, IRR, Payback), carbon footprint (LCA), and multi-criteria rankings in just a few clicks.",
-    "authors_short": "UFSC • Igor Catão Martins Vaz & Prof. Enedir Ghisi",
+    "authors_short": "UFSC • Prof. Igor Catão Martins Vaz & Prof. Enedir Ghisi",
     "btn_request_access": "Download",
     "btn_netuno_history": "View Netuno 4",
     "btn_like": "Like Triton",
@@ -435,7 +435,7 @@
     "back_to_triton": "Back to Triton page",
     "email_card_pill": "Email • Installers & Manuals",
     "email_card_title": "Receive Installer (.exe) & Manual (.pdf) via Email",
-    "email_card_desc": "Your request has been logged in our system. Click the button below to confirm your request directly via email (igorcmvaz@gmail.com) and receive the download link for your chosen edition.",
+    "email_card_desc": "Your request has been logged in our system. Click the button below to confirm your request directly via email (igor.catao@posgrad.ufsc.br) and receive the download link for your chosen edition.",
     "send_email_btn": "Send Request via Email",
     "copy_request_btn": "Copy Email & Request Text",
     "copied_request": "Email and request copied!",
@@ -516,6 +516,7 @@
   "roles": {
     "Professora": "Professor",
     "Professor": "Professor",
+    "Professor / Pesquisador Principal": "Professor • Lead Researcher",
     "Pesquisadora": "Researcher",
     "Pesquisador": "Researcher",
     "Pesquisador Doutorando": "PhD Student",
@@ -905,7 +906,7 @@
     "badge": "Collaboration & Technical Support",
     "title": "Contact and Suggestions for Triton",
     "subtitle": "Help improve Triton Beta by submitting your municipality's water tariff table, reporting simulation inconsistencies, or proposing research partnerships and new regional editions.",
-    "copy_email_btn": "Copy igorcmvaz@gmail.com",
+    "copy_email_btn": "Copy igor.catao@posgrad.ufsc.br",
     "email_copied": "Email copied!",
     "open_issue_btn": "Open Issue on GitHub",
     "form_title": "Contribution and Contact Form",
@@ -938,7 +939,7 @@
     "tariff_item5": "Link or PDF of the official tariff decree",
     "db_update_note": "Our team will update the official SQLite database for the upcoming release!",
     "team_title": "Developers & Coordination",
-    "dev_role": "Lead Developer • PhD in Civil Engineering",
+    "dev_role": "Lead Researcher & Professor • PhD in Civil Engineering",
     "prof_role": "Head of the Sustainable Environments Research Group",
     "department": "Department of Civil Engineering • Trindade Campus"
   }

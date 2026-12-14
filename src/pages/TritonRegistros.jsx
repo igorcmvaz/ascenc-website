@@ -201,7 +201,7 @@ export default function TritonRegistros() {
     try {
       await sendRegistrationToServer({
         name: "Teste ao Vivo (Painel)",
-        email: "igorcmvaz@gmail.com",
+        email: "igor.catao@posgrad.ufsc.br",
         institution: "UFSC (Verificação de Servidor)",
         edition: "Triton Brasil (BRL)",
         purpose: "Teste de Conexão em Tempo Real",

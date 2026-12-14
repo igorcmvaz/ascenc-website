@@ -12,7 +12,7 @@ export default function GESContact() {
         </p>
 
         <form
-          action="https://formsubmit.co/igorcmvaz@gmail.com"
+          action="https://formsubmit.co/igor.catao@posgrad.ufsc.br"
           method="POST"
           className="space-y-5"
         >

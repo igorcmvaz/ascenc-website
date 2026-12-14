@@ -35,7 +35,7 @@ import {
 
 export const TRITON_CONFIG = {
   version: "0.2.0",
-  authorEmail: "igorcmvaz@gmail.com",
+  authorEmail: "igor.catao@posgrad.ufsc.br",
   releases: {
     brl: {
       id: "Triton Brasil (BRL)",
@@ -75,13 +75,13 @@ No link do Zenodo estão reunidas as três edições da plataforma (Brasil, Ibé
 • Manual Técnico: Manual_Triton_Brasil_v0.2.0.pdf
 
 🔍 COLABORAÇÃO E REVISÃO DO DETALHAMENTO (VERSÃO BETA):
-A calibração das tarifas de água e esgoto (652 municípios), as séries de precipitação (CLIMBra / CMIP6) e os detalhes normativos (ABNT NBR 15527, NBR 5626 e Portaria GM/MS 888/2021) são específicos do modelo da Edição Brasil. Portanto, caso você identifique qualquer erro, tarifa desatualizada ou ponto de melhoria no detalhamento da sua cidade ou simulação, sua contribuição apontando esses ajustes por e-mail (igorcmvaz@gmail.com) será muito bem-vinda!
+A calibração das tarifas de água e esgoto (652 municípios), as séries de precipitação (CLIMBra / CMIP6) e os detalhes normativos (ABNT NBR 15527, NBR 5626 e Portaria GM/MS 888/2021) são específicos do modelo da Edição Brasil. Portanto, caso você identifique qualquer erro, tarifa desatualizada ou ponto de melhoria no detalhamento da sua cidade ou simulação, sua contribuição apontando esses ajustes por e-mail (igor.catao@posgrad.ufsc.br) será muito bem-vinda!
 
  COMO CITAR:
 Vaz, I. C. M., & Ghisi, E. (2026). Triton: Computational Platform for Rainwater Harvesting Simulation in Buildings (Version 0.2.0) [Computer software]. Universidade Federal de Santa Catarina (UFSC), Florianópolis, SC, Brasil.
 
 Atenciosamente,
-Igor Catão Martins Vaz & Prof. Enedir Ghisi
+Prof. Igor Catão Martins Vaz & Prof. Enedir Ghisi
 Grupo de Pesquisa Espaço Sustentável — UFSC`;
   }
 
@@ -99,13 +99,13 @@ No link do Zenodo encontram-se reunidas as três edições da plataforma (Brasil
 • Manual Técnico: Manual_Triton_Iberica_v0.2.0_PT.pdf
 
 🔍 COLABORAÇÃO E REVISÃO DO DETALHAMENTO (VERSÃO BETA):
-A estruturação e correção de tarifários de água e saneamento (ERSAR em Portugal e municípios espanhóis em Euros), as séries de precipitação diária por concelho/município (Iberia01, ERA5 e E-OBS) e os detalhes normativos (EN 16941-1) são específicos do modelo da Edição Ibérica. Portanto, a sua colaboração é muito importante: caso identifique algum erro ou necessidade de ajuste nos tarifários, na precipitação ou no detalhamento técnico, por favor avise-nos respondendo a este e-mail (igorcmvaz@gmail.com).
+A estruturação e correção de tarifários de água e saneamento (ERSAR em Portugal e municípios espanhóis em Euros), as séries de precipitação diária por concelho/município (Iberia01, ERA5 e E-OBS) e os detalhes normativos (EN 16941-1) são específicos do modelo da Edição Ibérica. Portanto, a sua colaboração é muito importante: caso identifique algum erro ou necessidade de ajuste nos tarifários, na precipitação ou no detalhamento técnico, por favor avise-nos respondendo a este e-mail (igor.catao@posgrad.ufsc.br).
 
 📖 COMO CITAR:
 Vaz, I. C. M., & Ghisi, E. (2026). Triton: Computational Platform for Rainwater Harvesting Simulation in Buildings (Version 0.2.0) [Computer software]. Universidade Federal de Santa Catarina (UFSC), Florianópolis, SC, Brasil.
 
 Com os melhores cumprimentos,
-Igor Catão Martins Vaz & Prof. Enedir Ghisi
+Prof. Igor Catão Martins Vaz & Prof. Enedir Ghisi
 Grupo de Pesquisa Espaço Sustentável — UFSC`;
   }
 
@@ -123,13 +123,13 @@ As três edições (Brasil, Ibérica e Internacional) estão hospedadas juntas n
 • User Manual: Manual_Triton_Internacional_v0.2.0_EN.pdf
 
 🔍 COLABORAÇÃO NO DETALHAMENTO / MODEL FEEDBACK (BETA):
-A parametrização de tarifas, precipitação (CSV) e detalhes operacionais são específicos de cada modelo e dos estudos de caso incluídos. Portanto, você pode ajudar no aprimoramento da ferramenta apontando eventuais erros ou sugestões no detalhamento diretamente para este e-mail (igorcmvaz@gmail.com).
+A parametrização de tarifas, precipitação (CSV) e detalhes operacionais são específicos de cada modelo e dos estudos de caso incluídos. Portanto, você pode ajudar no aprimoramento da ferramenta apontando eventuais erros ou sugestões no detalhamento diretamente para este e-mail (igor.catao@posgrad.ufsc.br).
 
 📖 COMO CITAR / HOW TO CITE:
 Vaz, I. C. M., & Ghisi, E. (2026). Triton: Computational Platform for Rainwater Harvesting Simulation in Buildings (Version 0.2.0) [Computer software]. Federal University of Santa Catarina (UFSC), Florianópolis, SC, Brazil.
 
 Atenciosamente / Best regards,
-Igor Catão Martins Vaz & Prof. Enedir Ghisi
+Prof. Igor Catão Martins Vaz & Prof. Enedir Ghisi
 Universidade Federal de Santa Catarina (UFSC)`;
   }
 
@@ -147,13 +147,13 @@ As três edições do Triton estão reunidas nessa mesma página do Zenodo. Ao a
 3. Edição Internacional (INT): Triton_Internacional_Setup_v0.2.0.exe + Manual_Triton_Internacional_v0.2.0_EN.pdf
 
 🔍 COLABORAÇÃO E REVISÃO DO DETALHAMENTO (VERSÃO BETA):
-A correção e calibração de tarifas de água/esgoto, séries de precipitação e detalhes técnicos/normativos são específicas de cada modelo regional (Brasil com CLIMBra e 652 municípios; Ibérica com Iberia01/E-OBS e tarifários ERSAR; Internacional com séries abertas). Portanto, caso você encontre algum erro ou ponto de melhoria nas tarifas, dados de chuva ou no detalhamento do modelo, sua ajuda apontando essas correções por e-mail (igorcmvaz@gmail.com) será muito bem-vinda!
+A correção e calibração de tarifas de água/esgoto, séries de precipitação e detalhes técnicos/normativos são específicas de cada modelo regional (Brasil com CLIMBra e 652 municípios; Ibérica com Iberia01/E-OBS e tarifários ERSAR; Internacional com séries abertas). Portanto, caso você encontre algum erro ou ponto de melhoria nas tarifas, dados de chuva ou no detalhamento do modelo, sua ajuda apontando essas correções por e-mail (igor.catao@posgrad.ufsc.br) será muito bem-vinda!
 
 📖 COMO CITAR:
 Vaz, I. C. M., & Ghisi, E. (2026). Triton: Computational Platform for Rainwater Harvesting Simulation in Buildings (Version 0.2.0) [Computer software]. Universidade Federal de Santa Catarina (UFSC), Florianópolis, SC, Brasil.
 
 Atenciosamente,
-Igor Catão Martins Vaz & Prof. Enedir Ghisi
+Prof. Igor Catão Martins Vaz & Prof. Enedir Ghisi
 Grupo de Pesquisa Espaço Sustentável — UFSC`;
 }
 
@@ -317,7 +317,7 @@ export default function Triton() {
     }
 
     // Plano A: dispara o e-mail em segundo plano via AJAX (sem travar a página caso o FormSubmit dê erro 522)
-    fetch("https://formsubmit.co/ajax/igorcmvaz@gmail.com", {
+    fetch("https://formsubmit.co/ajax/igor.catao@posgrad.ufsc.br", {
       method: "POST",
       keepalive: true,
       headers: {
@@ -336,12 +336,12 @@ export default function Triton() {
       }),
     }).catch(() => {});
 
-    // Abre o e-mail direcionado para igorcmvaz@gmail.com com o pedido de download preenchido
+    // Abre o e-mail direcionado para igor.catao@posgrad.ufsc.br com o pedido de download preenchido
     const subject = encodeURIComponent(
       `Pedido de Download do Triton (${formData.edition}) - ${formData.name}`
     );
     const body = encodeURIComponent(
-      `Olá, Igor!\n\nGostaria de solicitar o link de download do instalador (.exe) e manual (.pdf) do Triton v0.2.0 Beta.\n\n• Nome: ${formData.name}\n• E-mail: ${formData.email}\n• Instituição / Empresa: ${formData.institution}\n• Edição Desejada: ${formData.edition}\n• Finalidade: ${formData.purpose}\n\nObrigado(a)!`
+      `Olá, Prof. Igor!\n\nGostaria de solicitar o link de download do instalador (.exe) e manual (.pdf) do Triton v0.2.0 Beta.\n\n• Nome: ${formData.name}\n• E-mail: ${formData.email}\n• Instituição / Empresa: ${formData.institution}\n• Edição Desejada: ${formData.edition}\n• Finalidade: ${formData.purpose}\n\nObrigado(a)!`
     );
     window.location.href = `mailto:${TRITON_CONFIG.authorEmail}?subject=${subject}&body=${body}`;
 
@@ -452,7 +452,7 @@ export default function Triton() {
               </div>
 
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-semibold pt-1">
-                {t("triton.authors_short", "UFSC • Igor Catão Martins Vaz & Prof. Enedir Ghisi")}
+                {t("triton.authors_short", "UFSC • Prof. Igor Catão Martins Vaz & Prof. Enedir Ghisi")}
               </p>
             </div>
           </div>
@@ -939,7 +939,7 @@ export default function Triton() {
                   href={`mailto:${TRITON_CONFIG.authorEmail}?subject=${encodeURIComponent(
                     "Triton - Parceria para Nova Edição Regional"
                   )}&body=${encodeURIComponent(
-                    "Olá Igor e Prof. Enedir,\n\nTenho interesse em colaborar na criação de uma edição regional do Triton para o meu país/região.\n\nNome: \nInstituição: \nPaís/Região: "
+                    "Olá Prof. Igor e Prof. Enedir,\n\nTenho interesse em colaborar na criação de uma edição regional do Triton para o meu país/região.\n\nNome: \nInstituição: \nPaís/Região: "
                   )}`}
                   className="font-mono font-bold text-slate-700 dark:text-zinc-300 hover:text-teal-700 dark:hover:text-teal-400 underline truncate"
                 >
